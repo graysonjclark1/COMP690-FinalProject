@@ -1,0 +1,2 @@
+timestamp,model,framework,device,batch_size,avg_latency_ms,std_latency_ms,min_latency_ms,max_latency_ms,throughput_samples_per_sec,total_params
+2026-04-30T12:08:00.338728,EEGNet,TensorFlow,CPU,1,6.155567002424505,5.532389584149687,4.986399959307164,84.07079998869449,162.45457154574518,3524
